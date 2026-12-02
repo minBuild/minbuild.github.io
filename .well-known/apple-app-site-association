@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8G8DXAJZWK.io.minbuild.multishort"],
+        "components": [
+          { "/": "/multishort/tiktok/*", "comment": "multishort: TikTok Share Kit callback" }
+        ]
+      }
+    ]
+  }
+}

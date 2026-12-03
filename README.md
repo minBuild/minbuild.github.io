@@ -2,6 +2,8 @@
 
 minBuild 앱들의 소개·지원·개인정보 처리방침 페이지. <https://minbuild.github.io>
 
+**2026-12-03 이사:** 앱 페이지는 `https://play.lookjesus.com/<앱>/` 으로 옮겼다. 첫 화면과 `maldallija/`·`one-verse/`·`salary-meter/`·`snapshot-2003/`·`sudoku/`·`sweep/` 의 페이지는 같은 경로의 새 주소로 넘기기만 한다. 글은 새 주소 쪽 원본에서 고친다. 각 앱이 업데이트로 앱 안 링크와 스토어 주소를 새 주소로 바꾸면 이 레포에서 지운다. 그대로 두는 것: `multishort/`(심사 중), `.well-known/`(multishort 틱톡 앱 링크), `app-ads.txt`(스토어 개발자 웹사이트가 바뀔 때까지), `google3d854a95dd89d006.html`.
+
 - `app-ads.txt` — AdMob 광고 판매자 확인용. 사이트 맨 위(루트)에 있어야 한다.
 - `maldallija/` — 말달리자 - 택시미터기 (영어 이름 Flag Drop). 한국어는 `maldallija/`, 영어는 `maldallija/en/`에 소개·지원·개인정보 처리방침이 있다. App Store Connect는 한국어 현지화에 한국어 주소를, en-US 현지화에 영어 주소를 쓴다. 영어 페이지는 iOS와 Android를 함께 다룬다.
 - `salary-meter/` — 월급미터기 (스토어 이름 내진짜시급은?, 영어 이름 Real Wage Meter). 한국어는 `salary-meter/`, 영어는 `salary-meter/en/`에 소개·지원·개인정보 처리방침이 있다. App Store Connect는 한국어 현지화에 한국어 주소를, en-US 현지화에 영어 주소를 쓴다. 앱의 개인정보 화면이 처리방침 주소를 글자로 적는다(ko는 한국어, en은 영어 주소).
